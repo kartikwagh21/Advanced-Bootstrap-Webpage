@@ -1,0 +1,22 @@
+img {
+    background-color: #ddd; 
+}
+
+.hero-img {
+    height: 500px;
+    object-fit: cover;
+}
+
+.room-img {
+    height: 250px;
+    object-fit: cover;
+}
+
+.gallery-img {
+    height: 180px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.card { transition: 0.15s; }
+.card:hover { transform: translateY(-5px); }
